@@ -2,7 +2,7 @@
 
 I build games and tools at **G94**. Here are two things I’m making.
 
-![G94 projects: Zombie Street shows Cardiff from above. GamerCraft shows a Minecraft landscape.](media/g94-projects-borderless.png)
+![G94 projects: Zombie Street shows Cardiff from above. GamerCraft shows its custom Minecraft title screen.](media/g94-projects-menu.png)
 
 - **[Zombie Street](https://github.com/gamer94z/G94-Showcase):** zombie defence strategy set in real-world cities. [Watch Cardiff in motion.](https://gamer94z.github.io/G94-Showcase/)
 - **[GamerCraft](https://github.com/gamer94z/GamerCraft-Showcase):** a custom launcher and in-game companion for Minecraft: Java Edition.
